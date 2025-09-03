@@ -1,0 +1,164 @@
+.navbar {
+background: linear-gradient(90deg, #ca8639, #dbbf82);
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+transition: transform 0.3s ease-in-out;
+padding: 0.5rem 1rem;
+}
+.navbar-brand {
+font-weight: bold;
+font-size: 1.2rem;
+color: white !important;
+display: flex;
+align-items: center;
+gap: 8px;
+margin-left: 0;
+}
+.navbar-brand img {
+height: 45px;
+width: auto;
+}
+ 
+.dropdown-menu {
+background-color: #b18e66;
+border-radius: 0.5rem;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+.dropdown-item {
+color: white !important;
+font-weight: 500;
+display: flex;
+align-items: center;
+gap: 6px;
+padding: 0.5rem 1rem;
+}
+.navbar.hide {
+transform: translateY(-100%);
+}
+.navbar-nav {
+margin-left: auto;
+display: flex;
+gap: 15px;
+}
+.nav-link {
+color: white !important;
+font-weight: 500;
+display: flex;
+align-items: center;
+gap: 6px;
+padding: 0.5rem 0.8rem !important;
+}
+.nav-link:hover {
+color: yellow !important;
+}
+.dropdown-item:hover {
+color: yellow !important;
+background-color: transparent !important;
+}
+.navbar-toggler {
+border-color: white;
+padding: 0.25rem 0.5rem;
+}
+.navbar-toggler-icon {
+filter: invert(1);
+width: 1.2em;
+height: 1.2em;
+}
+ 
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+.navbar-nav {
+gap: 0;
+padding: 1rem 0;
+}
+.nav-item {
+margin: 0.3rem 0;
+}
+.dropdown-menu {
+margin-left: 1rem;
+width: calc(100% - 2rem);
+}
+}
+ 
+@media (min-width: 992px) {
+.navbar-brand {
+font-size: 1.5rem;
+gap: 10px;
+margin-left: -40px;
+}
+.navbar-brand img {
+height: 60px;
+}
+.navbar-nav {
+gap: 30px;
+}
+}
+/* Football page specific responsive styles */
+.background {
+    background-color: rgba(39, 35, 35, 0.5);
+    color: #ffffff;
+}
+ 
+.card-img-overlay .row {
+    margin: 0;
+}
+ 
+.card-img-overlay .col-md-4,
+.card-img-overlay .col-md-7 {
+    padding: 1rem;
+}
+ 
+#sport_images {
+    height: 400px !important;
+    object-fit: cover;
+}
+ 
+/* Responsive adjustments for football content */
+@media (max-width: 767.98px) {
+    .card-img-overlay .row {
+        flex-direction: column;
+    }
+    
+    .card-img-overlay .offset-md-1 {
+        margin-left: 0 !important;
+    }
+    
+    .card-img-overlay .col-md-4,
+    .card-img-overlay .col-md-7 {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .card-img-overlay .col-md-7 {
+        margin-top: 1rem;
+        padding: 1.5rem !important;
+    }
+    
+    #sport_images {
+        height: 900px !important;
+    }
+    
+    .form-select {
+        font-size: 0.9rem;
+    }
+}
+ 
+@media (min-width: 768px) and (max-width: 991.98px) {
+    #sport_images {
+        height: 450px !important;
+    }
+    
+    .card-img-overlay .col-md-7 {
+        padding: 2rem !important;
+    }
+}
+ 
+@media (min-width: 992px) {
+    #sport_images {
+        height: 700px !important;
+    }
+    
+    .card-img-overlay .col-md-7 {
+        padding: 3rem !important;
+    }
+}
+
